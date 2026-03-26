@@ -15,7 +15,7 @@ jobs:
     steps:
       ...
 
-      uses: cyber-dojo/pinned-checkout@main
+      uses: cyber-dojo-start-points/pinned-checkout@main
       with:
         fetch-depth: 1
 ...
